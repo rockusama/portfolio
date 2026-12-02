@@ -35,6 +35,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid color-mix(in
 #about blockquote a { color: var(--background); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 #about blockquote a:hover { background: var(--background); color: var(--accent); }
 #about blockquote a:focus-visible { outline-color: var(--background); }
+.ask { color: color-mix(in srgb, var(--foreground) 55%, transparent); margin-left: 1ch; }
 @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
 </style>
 </head>
@@ -54,7 +55,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid color-mix(in
 
 <main>
   <section class="hero" id="top">
-    <p class="prompt">$ whoami</p>
+    <p class="prompt">$ whoami <span class="ask"># кто ты?</span></p>
     <h1>Егор Алешин. Пишу на C#. Ищу первую работу разработчиком.<span class="cursor" aria-hidden="true"></span></h1>
     <p>Учусь на программной инженерии. Делаю настольные приложения, работаю с базами данных и API.</p>
 
@@ -73,7 +74,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid color-mix(in
   </section>
 
   <section id="stack">
-    <p class="prompt">$ cat stack.txt</p>
+    <p class="prompt">$ cat stack.txt <span class="ask"># а что ты умеешь?</span></p>
     <div class="tags">
       <code>C#</code>
       <code>PostgreSQL</code>
@@ -87,7 +88,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid color-mix(in
   </section>
 
   <section id="projects">
-    <p class="prompt">$ ls projects/</p>
+    <p class="prompt">$ ls projects/ <span class="ask"># а что ты уже делал?</span></p>
 
     <article class="project">
       <h3>./DndScreens</h3>
@@ -112,7 +113,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid color-mix(in
   </section>
 
   <section id="about">
-    <p class="prompt">$ cat about.md</p>
+    <p class="prompt">$ cat about.md <span class="ask"># расскажи о себе</span></p>
     <blockquote>
       <p>Я самоучка. Начал с C#, затем освоил PostgreSQL и WPF. Сейчас учусь на втором курсе программной инженерии и изучаю C++.</p>
       <p>У меня есть год опыта работы и среднее техническое образование. Готов к стажировке или позиции junior-разработчика в любом направлении.</p>
@@ -121,7 +122,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid color-mix(in
   </section>
 
   <section id="contacts">
-    <p class="prompt">$ cat contacts.txt</p>
+    <p class="prompt">$ cat contacts.txt <span class="ask"># как с тобой связаться?</span></p>
     <ul class="contacts">
       <li><span>telegram</span><a href="https://t.me/rockusama" target="_blank" rel="noopener">@rockusama</a></li>
       <li><span>email</span><a href="mailto:egoraleshin2006@gmail.com">egoraleshin2006@gmail.com</a></li>
