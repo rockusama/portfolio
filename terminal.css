@@ -465,13 +465,14 @@ button {
 
 .tech-icon {
     display: inline-block;
-    width: 1em;
-    height: 1em;
     margin: 0 0.35em 0 0;
-    padding: 0;
-    border: 0;
+    color: var(--accent);
+    font-size: 1.1em;
     vertical-align: -0.15em;
-    object-fit: contain;
+}
+
+.tech-icon.colored {
+    color: var(--accent);
 }
 
 .project {
