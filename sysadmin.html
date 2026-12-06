@@ -6,39 +6,41 @@
 <title>Егор Алешин, системный администратор</title>
 <meta name="description" content="Егор Алешин. Linux, сети, VPN, диагностика ПК. Ищу позицию системного администратора или специалиста первой линии поддержки.">
 <link rel="stylesheet" href="terminal.css">
+<script src="site.js" defer></script>
 </head>
-<body>
+<body data-page="sysadmin.html">
 <div class="page">
 
 <header class="bar">
   <div>egor@sysadmin:~$</div>
-  <nav class="nav" aria-label="Навигация">
-    <a href="#skills">навыки</a>
-    <a href="#projects">проекты</a>
-    <a href="#workflow">подход</a>
-    <a href="#about">обо мне</a>
-    <a href="#contacts">контакты</a>
-    <a href="index.html">разработчик</a>
+  <nav class="nav" aria-label="Навигация" data-i18n-aria="nav.aria">
+    <a href="#skills" data-i18n="nav.skills">навыки</a>
+    <a href="#projects" data-i18n="nav.projects">проекты</a>
+    <a href="#workflow" data-i18n="nav.workflow">подход</a>
+    <a href="#about" data-i18n="nav.about">обо мне</a>
+    <a href="#contacts" data-i18n="nav.contacts">контакты</a>
+    <a class="page-link" href="index.html" data-i18n="nav.developer">разработчик</a>
+    <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">EN</button>
   </nav>
 </header>
 
 <main>
   <section class="hero" id="top">
-    <p class="prompt">$ whoami <span class="ask"># кто ты?</span></p>
-    <h1>Егор Алешин<span class="cursor" aria-hidden="true"></span></h1>
-    <p class="role">Системный администратор / специалист первой линии поддержки</p>
-    <p>Настраиваю Linux, сети и VPN. Диагностирую железо. Свои сервисы поднимаю и поддерживаю сам.</p>
-    <p class="availability"><span aria-hidden="true">●</span> Рассматриваю предложения</p>
+    <p class="prompt">$ whoami <span class="ask" data-i18n="hero.ask"># кто ты?</span></p>
+    <h1><span data-i18n="profile.fullName">Егор Алешин</span><span class="cursor" aria-hidden="true"></span></h1>
+    <p class="role" data-i18n="hero.roleSysadmin">Системный администратор / специалист первой линии поддержки</p>
+    <p data-i18n="hero.introSysadmin">Настраиваю Linux, сети и VPN. Диагностирую железо. Свои сервисы поднимаю и поддерживаю сам.</p>
+    <p class="availability"><span aria-hidden="true">●</span> <span data-i18n="hero.availabilitySysadmin">Рассматриваю предложения</span></p>
 
     <div class="btns">
-      <a class="button" href="#contacts">Написать мне</a>
+      <a class="button" href="#contacts" data-i18n="hero.contact">Написать мне</a>
       <a class="button" href="https://github.com/rockusama" target="_blank" rel="noopener">GitHub</a>
     </div>
   </section>
 
   <section id="skills">
-    <p class="prompt">$ cat skills.txt <span class="ask"># а что ты умеешь?</span></p>
-    <h2 class="section-title">Навыки и технологии</h2>
+    <p class="prompt">$ cat skills.txt <span class="ask" data-i18n="stack.ask"># а что ты умеешь?</span></p>
+    <h2 class="section-title" data-i18n="stack.title">Навыки и технологии</h2>
     <div class="tags">
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="">Linux</code>
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" alt="">Raspberry Pi</code>
@@ -46,57 +48,57 @@
       <code>AdGuard Home</code>
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</code>
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">Git</code>
-      <code>Сборка и диагностика ПК</code>
+      <code data-i18n="stack.pc">Сборка и диагностика ПК</code>
     </div>
   </section>
 
   <section id="projects">
-    <p class="prompt">$ ls projects/ <span class="ask"># а что ты уже настраивал?</span></p>
-    <h2 class="section-title">Проекты и практика</h2>
+    <p class="prompt">$ ls projects/ <span class="ask" data-i18n="projects.askSysadmin"># а что ты уже настраивал?</span></p>
+    <h2 class="section-title" data-i18n="projects.titleSysadmin">Проекты и практика</h2>
 
     <article class="project">
       <h3>./vless-gateway</h3>
-      <p>Raspberry Pi работает как прозрачный VPN-шлюз на VLESS. Устройства в сети подключаются без настройки клиента. AdGuard Home блокирует рекламу для всей сети.</p>
+      <p data-i18n="project.gateway">Raspberry Pi работает как прозрачный VPN-шлюз на VLESS. Устройства в сети подключаются без настройки клиента. AdGuard Home блокирует рекламу для всей сети.</p>
       <div class="tags"><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" alt="">Raspberry Pi</code><code>VLESS</code><code>AdGuard Home</code></div>
     </article>
 
     <article class="project">
       <h3>./xray-vpn</h3>
-      <p>Собственный VPN на Linux на ядре xray. Несколько серверов объединены общей базой данных. Есть панель управления.</p>
-      <div class="tags"><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="">Linux</code><code>xray</code><code>база данных</code></div>
+      <p data-i18n="project.xray">Собственный VPN на Linux на ядре xray. Несколько серверов объединены общей базой данных. Есть панель управления.</p>
+      <div class="tags"><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="">Linux</code><code>xray</code><code data-i18n="stack.database">база данных</code></div>
     </article>
 
     <article class="project">
       <h3>./home-pc</h3>
-      <p>Рабочий ПК: Ryzen 9 5950X, RTX 3070, материнская плата B550M Aorus Elite. Сам настраиваю и обслуживаю.</p>
+      <p data-i18n="project.pc">Рабочий ПК: Ryzen 9 5950X, RTX 3070, материнская плата B550M Aorus Elite. Сам настраиваю и обслуживаю.</p>
       <div class="tags"><code>AMD</code><code>NVIDIA</code><code>BIOS</code></div>
     </article>
   </section>
 
   <section id="workflow">
-    <p class="prompt">$ cat workflow.md <span class="ask"># как ты решаешь проблемы?</span></p>
-    <h2 class="section-title">Подход к решению задач</h2>
+    <p class="prompt">$ cat workflow.md <span class="ask" data-i18n="workflow.ask"># как ты решаешь проблемы?</span></p>
+    <h2 class="section-title" data-i18n="workflow.title">Подход к решению задач</h2>
     <ol class="steps">
-      <li>Уточняю симптомы и срочность. Сообщаю пользователю, когда приду.</li>
-      <li>Сначала проверяю простое: кабели, питание, порты, входы монитора.</li>
-      <li>Переустанавливаю компоненты, проверяю BIOS и сигналы POST.</li>
-      <li>Если проблема на сервере или в сети, передаю на следующую линию и держу пользователя в курсе.</li>
-      <li>Записываю причину и решение в тикет.</li>
+      <li data-i18n="workflow.1">Уточняю симптомы и срочность. Сообщаю пользователю, когда приду.</li>
+      <li data-i18n="workflow.2">Сначала проверяю простое: кабели, питание, порты, входы монитора.</li>
+      <li data-i18n="workflow.3">Переустанавливаю компоненты, проверяю BIOS и сигналы POST.</li>
+      <li data-i18n="workflow.4">Если проблема на сервере или в сети, передаю на следующую линию и держу пользователя в курсе.</li>
+      <li data-i18n="workflow.5">Записываю причину и решение в тикет.</li>
     </ol>
   </section>
 
   <section id="about">
-    <p class="prompt">$ cat about.md <span class="ask"># расскажи о себе</span></p>
-    <h2 class="section-title">Обо мне</h2>
+    <p class="prompt">$ cat about.md <span class="ask" data-i18n="about.ask"># расскажи о себе</span></p>
+    <h2 class="section-title" data-i18n="about.title">Обо мне</h2>
     <blockquote>
-      <p>Самостоятельно изучаю и продолжаю изучать системное администрирование. Учусь на втором курсе по специальности «программная инженерия». Есть год опыта работы и среднее техническое образование.</p>
-      <p>Готов к позиции первой линии поддержки или junior-администратора. Ещё я пишу код: <a href="index.html">портфолио разработчика</a>.</p>
+      <p data-i18n="about.admin1">Самостоятельно изучаю и продолжаю изучать системное администрирование. Учусь на втором курсе по специальности «программная инженерия». Есть год опыта работы и среднее техническое образование.</p>
+      <p><span data-i18n="about.admin2">Готов к позиции первой линии поддержки или junior-администратора. Ещё я пишу код:</span> <a class="page-link" href="index.html" data-i18n="about.portfolio">портфолио разработчика</a>.</p>
     </blockquote>
   </section>
 
   <section id="contacts">
-    <p class="prompt">$ cat contacts.txt <span class="ask"># как с тобой связаться?</span></p>
-    <h2 class="section-title">Контакты</h2>
+    <p class="prompt">$ cat contacts.txt <span class="ask" data-i18n="contacts.ask"># как с тобой связаться?</span></p>
+    <h2 class="section-title" data-i18n="contacts.title">Контакты</h2>
     <ul class="contacts">
       <li><span>telegram</span><a href="https://t.me/rockusama" target="_blank" rel="noopener">@rockusama</a></li>
       <li><span>email</span><a href="mailto:egoraleshin2006@gmail.com">egoraleshin2006@gmail.com</a></li>

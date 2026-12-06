@@ -922,3 +922,17 @@ footer .prompt {
         transition: none;
     }
 }
+
+.language-toggle {
+    padding: 3px 8px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 0.8rem;
+}
+
+.language-toggle:hover {
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
+    color: var(--accent);
+}

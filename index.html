@@ -6,46 +6,48 @@
 <title>Егор Алешин, разработчик C#</title>
 <meta name="description" content="Портфолио Егора Алешина. C#, PostgreSQL, WPF, Python. Ищу стажировку или junior-позицию.">
 <link rel="stylesheet" href="terminal.css">
+<script src="site.js" defer></script>
 </head>
-<body>
+<body data-page="index.html">
 <div class="page">
 
 <header class="bar">
   <div>egor@portfolio:~$</div>
-  <nav class="nav" aria-label="Навигация">
-    <a href="#stack">стек</a>
-    <a href="#projects">проекты</a>
-    <a href="#about">обо мне</a>
-    <a href="#contacts">контакты</a>
-    <a href="sysadmin.html">сисадмин</a>
+  <nav class="nav" aria-label="Навигация" data-i18n-aria="nav.aria">
+    <a href="#stack" data-i18n="nav.stack">стек</a>
+    <a href="#projects" data-i18n="nav.projects">проекты</a>
+    <a href="#about" data-i18n="nav.about">обо мне</a>
+    <a href="#contacts" data-i18n="nav.contacts">контакты</a>
+    <a class="page-link" href="sysadmin.html" data-i18n="nav.sysadmin">сисадмин</a>
+    <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">EN</button>
   </nav>
 </header>
 
 <main>
   <section class="hero" id="top">
-    <p class="prompt">$ whoami <span class="ask"># кто ты?</span></p>
-    <h1>Егор Алешин<span class="cursor" aria-hidden="true"></span></h1>
-    <p class="role">Разработчик C# · ищу стажировку или первую работу</p>
-    <p>Учусь по специальности «программная инженерия». Создаю настольные приложения и работаю с базами данных и API.</p>
-    <p class="availability"><span aria-hidden="true">●</span> Открыт к предложениям</p>
+    <p class="prompt">$ whoami <span class="ask" data-i18n="hero.ask"># кто ты?</span></p>
+    <h1><span data-i18n="profile.fullName">Егор Алешин</span><span class="cursor" aria-hidden="true"></span></h1>
+    <p class="role" data-i18n="hero.role">Разработчик C# · ищу стажировку или первую работу</p>
+    <p data-i18n="hero.intro">Учусь по специальности «программная инженерия». Создаю настольные приложения и работаю с базами данных и API.</p>
+    <p class="availability"><span aria-hidden="true">●</span> <span data-i18n="hero.availability">Открыт к предложениям</span></p>
 
 <pre><code>public class Developer
 {
-    public string Name  = "Егор";
+    public string Name  = "<span data-i18n="profile.name">Егор</span>";
     public string Stack = "C#, PostgreSQL";
-    public string City  = "Санкт-Петербург";
+    public string City  = "<span data-i18n="profile.city">Санкт-Петербург</span>";
     public bool OpenToWork = true;
 }</code></pre>
 
     <div class="btns">
-      <a class="button" href="#contacts">Написать мне</a>
+      <a class="button" href="#contacts" data-i18n="hero.contact">Написать мне</a>
       <a class="button" href="https://github.com/rockusama" target="_blank" rel="noopener">GitHub</a>
     </div>
   </section>
 
   <section id="stack">
-    <p class="prompt">$ cat stack.txt <span class="ask"># а что ты умеешь?</span></p>
-    <h2 class="section-title">Навыки и технологии</h2>
+    <p class="prompt">$ cat stack.txt <span class="ask" data-i18n="stack.ask"># а что ты умеешь?</span></p>
+    <h2 class="section-title" data-i18n="stack.title">Навыки и технологии</h2>
     <div class="tags">
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="">C#</code>
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</code>
@@ -54,49 +56,49 @@
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="">Python</code>
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="">VS Code</code>
       <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetbrains/jetbrains-original.svg" alt="">JetBrains Rider</code>
-      <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="">C++ (изучаю)</code>
+      <code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="">C++ <span data-i18n="stack.learning">(изучаю)</span></code>
     </div>
   </section>
 
   <section id="projects">
-    <p class="prompt">$ ls projects/ <span class="ask"># а что ты уже делал?</span></p>
-    <h2 class="section-title">Проекты</h2>
+    <p class="prompt">$ ls projects/ <span class="ask" data-i18n="projects.ask"># а что ты уже делал?</span></p>
+    <h2 class="section-title" data-i18n="projects.title">Проекты</h2>
 
     <article class="project">
       <h3>./DndScreens</h3>
-      <p>Приложение для игры в настольную D&amp;D. Панель ведущего, общий экран игроков и отдельный экран здоровья персонажей. Рассчитано на несколько мониторов.</p>
+      <p data-i18n="project.dnd">Приложение для игры в настольную D&amp;D. Панель ведущего, общий экран игроков и отдельный экран здоровья персонажей. Рассчитано на несколько мониторов.</p>
       <div class="tags"><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="">C#</code><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt="">WPF</code></div>
-      <div class="links"><a href="https://github.com/rockusama" target="_blank" rel="noopener">Код на GitHub</a></div>
+      <div class="links"><a href="https://github.com/rockusama" target="_blank" rel="noopener" data-i18n="project.github">Код на GitHub</a></div>
     </article>
 
     <article class="project">
       <h3>./visual-novel-renderer</h3>
-      <p>Инструмент на C#, который отображает сцены визуальной новеллы: фон, персонажи, текст диалогов.</p>
+      <p data-i18n="project.visualNovel">Инструмент на C#, который отображает сцены визуальной новеллы: фон, персонажи, текст диалогов.</p>
       <div class="tags"><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="">C#</code></div>
-      <div class="links"><a href="https://github.com/rockusama" target="_blank" rel="noopener">Код на GitHub</a></div>
+      <div class="links"><a href="https://github.com/rockusama" target="_blank" rel="noopener" data-i18n="project.github">Код на GitHub</a></div>
     </article>
 
     <article class="project">
       <h3>./gmod-blender-sync</h3>
-      <p>Система передаёт данные между Garry's Mod и Blender в реальном времени. Изменения в одной программе сразу видны в другой.</p>
+      <p data-i18n="project.gmodBlender">Система передаёт данные между Garry's Mod и Blender в реальном времени. Изменения в одной программе сразу видны в другой.</p>
       <div class="tags"><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="">Python</code><code><img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" alt="">Lua</code></div>
-      <div class="links"><a href="https://github.com/rockusama" target="_blank" rel="noopener">Код на GitHub</a></div>
+      <div class="links"><a href="https://github.com/rockusama" target="_blank" rel="noopener" data-i18n="project.github">Код на GitHub</a></div>
     </article>
   </section>
 
   <section id="about">
-    <p class="prompt">$ cat about.md <span class="ask"># расскажи о себе</span></p>
-    <h2 class="section-title">Обо мне</h2>
+    <p class="prompt">$ cat about.md <span class="ask" data-i18n="about.ask"># расскажи о себе</span></p>
+    <h2 class="section-title" data-i18n="about.title">Обо мне</h2>
     <blockquote>
-      <p>Самостоятельно изучаю и продолжаю изучать C#, Python, PostgreSQL, WPF и C++. Учусь на втором курсе по специальности «программная инженерия».</p>
-      <p>У меня есть год опыта работы и среднее техническое образование. Готов к стажировке или позиции junior-разработчика в любом направлении.</p>
-      <p>Вне кода занимаюсь анимацией, музыкой и настольными играми.</p>
+      <p data-i18n="about.1">Самостоятельно изучаю и продолжаю изучать C#, Python, PostgreSQL, WPF и C++. Учусь на втором курсе по специальности «программная инженерия».</p>
+      <p data-i18n="about.2">У меня есть год опыта работы и среднее техническое образование. Готов к стажировке или позиции junior-разработчика в любом направлении.</p>
+      <p data-i18n="about.3">Вне кода занимаюсь анимацией, музыкой и настольными играми.</p>
     </blockquote>
   </section>
 
   <section id="contacts">
-    <p class="prompt">$ cat contacts.txt <span class="ask"># как с тобой связаться?</span></p>
-    <h2 class="section-title">Контакты</h2>
+    <p class="prompt">$ cat contacts.txt <span class="ask" data-i18n="contacts.ask"># как с тобой связаться?</span></p>
+    <h2 class="section-title" data-i18n="contacts.title">Контакты</h2>
     <ul class="contacts">
       <li><span>telegram</span><a href="https://t.me/rockusama" target="_blank" rel="noopener">@rockusama</a></li>
       <li><span>email</span><a href="mailto:egoraleshin2006@gmail.com">egoraleshin2006@gmail.com</a></li>
